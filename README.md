@@ -1,4 +1,4 @@
-# ChatAlumnosIA
+# Agente orquestador en Java con LangChain4j
 
 Proyecto Maven (Java 27) con Hibernate 7 y LangChain4j.
 
